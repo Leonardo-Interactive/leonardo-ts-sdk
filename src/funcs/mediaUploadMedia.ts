@@ -29,7 +29,9 @@ import { Result } from "../sdk/types/fp.js";
  * Upload media
  *
  * @remarks
- * This endpoint returns presigned details to upload a media file to S3
+ * This endpoint returns presigned POST credentials to upload a video or audio file directly to S3.
+ *
+ * It takes video and audio only. Upload images with [Upload init image](https://docs.leonardo.ai/v1.0/reference/uploadinitimage) (`POST /init-image`) instead: this endpoint does not give a usable image ID.
  */
 export function mediaUploadMedia(
   client: LeonardoCore,
